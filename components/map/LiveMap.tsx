@@ -69,7 +69,6 @@ export function LiveMap({ guides, selectedId, onSelect }: Props) {
     el.type = "button";
     el.setAttribute("aria-label", `Select ${g.name}`);
 
-    // ✅ brand-like marker (gold ring when selected)
     el.className = [
       "relative flex h-12 w-12 items-center justify-center rounded-full border-2 bg-white shadow-md",
       isAvailable ? "border-emerald-500" : "border-red-500",
